@@ -1,10 +1,10 @@
 {
-  "ValidChannels": {
+  "ValidChannels": [
     "ZBeta",
     "ZTest"
-  },
-  "DefaultChannels": {
+  ],
+  "DefaultChannels": [
     "Production",
     "Live"
-  }
+  ]
 }
