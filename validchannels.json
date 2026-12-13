@@ -1,7 +1,7 @@
 {
   "ValidChannels": [
     "ZBeta",
-    "ZTest"
+    "ZDevExperiments"
   ],
   "DefaultChannels": [
     "Production",
